@@ -8,7 +8,7 @@ require (
 	github.com/disgoorg/snowflake/v2 v2.0.3
 	github.com/getsentry/sentry-go v0.50.1
 	github.com/getsentry/sentry-go/slog v0.50.1
-	github.com/jackc/pgx/v5 v5.14.0
+	github.com/jackc/pgx/v5 v5.14.1
 	github.com/lmittmann/tint v1.2.1
 	golang.org/x/sync v0.25.0
 )
